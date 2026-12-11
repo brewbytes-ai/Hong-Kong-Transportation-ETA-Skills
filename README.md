@@ -1,6 +1,6 @@
-![HK Traffic Skills：香港交通實時到站。卡通風格橫額：港鐵列車、輕鐵、九巴、城巴、專線小巴、嶼巴及港鐵接駁巴士，背景是維港及獅子山](assets/banner.png)
+![Hong Kong Transportation ETA Skills：香港交通實時到站。卡通風格橫額：港鐵列車、輕鐵、九巴、城巴、專線小巴、嶼巴及港鐵接駁巴士，背景是維港及獅子山](assets/banner.png)
 
-# HK traffic skills
+# Hong Kong Transportation ETA Skills
 
 繁體中文 | [English](README.en.md)
 

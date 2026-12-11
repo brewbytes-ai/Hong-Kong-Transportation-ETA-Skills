@@ -1,6 +1,6 @@
-![HK Traffic Skills, real-time Hong Kong transport arrivals for AI agents. Cartoon banner: an MTR train, Light Rail, KMB and Citybus double-deckers, a green minibus, an NLB bus and an MTR feeder bus, with Victoria Harbour and Lion Rock behind](assets/banner.png)
+![Hong Kong Transportation ETA Skills: real-time Hong Kong transport arrivals for AI agents. Cartoon banner: an MTR train, Light Rail, KMB and Citybus double-deckers, a green minibus, an NLB bus and an MTR feeder bus, with Victoria Harbour and Lion Rock behind](assets/banner.png)
 
-# HK traffic skills
+# Hong Kong Transportation ETA Skills
 
 [繁體中文](README.md) | English
 
